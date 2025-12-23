@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html lang="en">
+
+  <head>
+    <meta charset="UTF-8">
+    <title>CozyStay Homestay</title>
+    <link rel="stylesheet" href="./style.css">
+
+  </head>
+    
+  <body>
+  <!DOCTYPE html>
+<html lang="ms">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CozyStay Homestay - Penginapan Santai</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600&family=Playfair+Display:wght@400;500;600&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="logo">
+                <i class="fas fa-home"></i>
+                <h1>CozyStay</h1>
+            </div>
+            <div class="nav-menu">
+                <a href="#home" class="nav-link active">Laman Utama</a>
+                <a href="#about" class="nav-link">Tentang Kami</a>
+                <a href="#rooms" class="nav-link">Bilik</a>
+                <a href="#gallery" class="nav-link">Galeri</a>
+                <a href="#booking" class="nav-link">Tempah</a>
+            </div>
+            <div class="language-switcher">
+                <button id="language-toggle">
+                    <i class="fas fa-globe"></i>
+                    <span id="lang-text">English</span>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-overlay">
+            <h2 id="hero-title">Ketenangan Kampung, Kemesraan Keluarga</h2>
+            <p id="hero-subtitle">Penginapan selesa & mesra keluarga di kawasan kampung yang tenang</p>
+            <a href="#booking" class="btn-primary" id="hero-button">Tempah Sekarang</a>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="section about">
+        <div class="container">
+            <h2 id="about-title">Tentang CozyStay Homestay</h2>
+            <p id="about-text">CozyStay Homestay menyediakan penginapan selesa dan mesra keluarga di kawasan kampung yang tenang, sesuai untuk percutian santai atau staycation pendek. Nikmati pengalaman unik hidup di kampung dengan keselesaan moden.</p>
+            <div class="features">
+                <div class="feature-card">
+                    <i class="fas fa-calendar-day"></i>
+                    <h4 id="feature1">Penginapan Harian & Mingguan</h4>
+                </div>
+                <div class="feature-card">
+                    <i class="fas fa-home"></i>
+                    <h4 id="feature2">Standard & Suite Keluarga</h4>
+                </div>
+                <div class="feature-card">
+                    <i class="fas fa-wifi"></i>
+                    <h4 id="feature3">Wi-Fi Percuma</h4>
+                </div>
+                <div class="feature-card">
+                    <i class="fas fa-utensils"></i>
+                    <h4 id="feature4">Dapur Lengkap</h4>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Rooms Section -->
+    <section id="rooms" class="section rooms">
+        <div class="container">
+            <h2 id="rooms-title">Pilihan Bilik Kami</h2>
+            <p id="rooms-subtitle">Pilih penginapan yang sesuai untuk keperluan anda</p>
+            <div class="room-cards">
+                <div class="card">
+                    <div class="card-image" style="background-image: url('https://images.unsplash.com/photo-1611892440504-42a792e24d32?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80');">
+                        <div class="card-badge">Popular</div>
+                    </div>
+                    <div class="card-content">
+                        <h3 id="room1-title">Bilik Standard</h3>
+                        <p id="room1-desc">Sesuai untuk pasangan atau solo traveler. Termasuk bilik air peribadi, katil queen, dan TV.</p>
+                        <div class="room-price">
+                            <span id="room1-price">RM120</span> <span id="room1-night">/malam</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="card">
+                    <div class="card-image" style="background-image: url('https://images.unsplash.com/photo-1613977257363-707ba9348227?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80');">
+                        <div class="card-badge">Keluarga</div>
+                    </div>
+                    <div class="card-content">
+                        <h3 id="room2-title">Suite Keluarga</h3>
+                        <p id="room2-desc">Luas untuk keluarga sehingga 5 orang. Dengan ruang tamu, dapur kecil, dan 2 bilik tidur.</p>
+                        <div class="room-price">
+                            <span id="room2-price">RM220</span> <span id="room2-night">/malam</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Gallery Section -->
+    <section id="gallery" class="section gallery">
+        <div class="container">
+            <h2 id="gallery-title">Galeri CozyStay</h2>
+            <p id="gallery-subtitle">Lihat kemudahan dan persekitaran homestay kami</p>
+            <div class="gallery-grid">
+                <div class="gallery-item" style="background-image: url('https://images.unsplash.com/photo-1584132967334-10e028bd69f7?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80');">
+                    <div class="gallery-caption">Luaran Homestay</div>
+                </div>
+                <div class="gallery-item" style="background-image: url('https://images.unsplash.com/photo-1518780664697-55e3ad937233?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80');">
+                    <div class="gallery-caption">Dapur Lengkap</div>
+                </div>
+                <div class="gallery-item" style="background-image: url('https://images.unsplash.com/photo-1493663284031-b7e3aefcae8e?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80');">
+                    <div class="gallery-caption">Ruang Rehat Luar</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Booking Form -->
+    <section id="booking" class="section booking">
+        <div class="container">
+            <h2 id="booking-title">Tempah Penginapan Anda</h2>
+            <p id="booking-subtitle">Isi borang di bawah dan kami akan hubungi anda untuk pengesahan</p>
+            
+            <div class="booking-container">
+                <form id="booking-form" class="booking-form">
+                    <div class="form-group">
+                        <label for="name" id="label-name"><i class="fas fa-user"></i> Nama Penuh *</label>
+                        <input type="text" id="name" name="name" required>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="email" id="label-email"><i class="fas fa-envelope"></i> Email *</label>
+                        <input type="email" id="email" name="email" required>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="phone" id="label-phone"><i class="fas fa-phone"></i> No. Telefon *</label>
+                        <input type="tel" id="phone" name="phone" required>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="guests" id="label-guests"><i class="fas fa-users"></i> Bilangan Tetamu *</label>
+                        <input type="number" id="guests" name="guests" min="1" max="10" required>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="checkin" id="label-checkin"><i class="fas fa-calendar-check"></i> Tarikh Masuk *</label>
+                        <input type="date" id="checkin" name="checkin" required>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="checkout" id="label-checkout"><i class="fas fa-calendar-times"></i> Tarikh Keluar *</label>
+                        <input type="date" id="checkout" name="checkout" required>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="room-type" id="label-roomtype"><i class="fas fa-bed"></i> Jenis Bilik *</label>
+                        <select id="room-type" name="room-type" required>
+                            <option value="">Pilih bilik</option>
+                            <option value="standard">Bilik Standard</option>
+                            <option value="family">Suite Keluarga</option>
+                        </select>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="message" id="label-message"><i class="fas fa-comment"></i> Mesej Khas</label>
+                        <textarea id="message" name="message" rows="3"></textarea>
+                    </div>
+                    
+                    <button type="submit" class="btn-submit" id="submit-btn">
+                        <i class="fas fa-paper-plane"></i> <span id="submit-text">Hantar Tempahan</span>
+                    </button>
+                    
+                    <p class="form-note" id="form-note">* Kami akan menghubungi anda dalam masa 24 jam untuk pengesahan.</p>
+                </form>
+            </div>
+            
+            <div id="form-message" class="form-message"></div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-logo">
+                    <i class="fas fa-home"></i>
+                    <h3>CozyStay Homestay</h3>
+                    <p id="footer-tagline">Ketenangan & Keselesaan untuk Keluarga Anda</p>
+                </div>
+                <div class="footer-contact">
+                    <h4 id="contact-title">Hubungi Kami</h4>
+                    <p><i class="fas fa-phone"></i> <span id="contact-phone">+60 12-345 6789</span></p>
+                    <p><i class="fas fa-envelope"></i> <span id="contact-email">hello@cozystay.com</span></p>
+                    <p><i class="fas fa-map-marker-alt"></i> <span id="contact-address">Kampung Tenang, Malaysia</span></p>
+                </div>
+            </div>
+            <p class="copyright" id="copyright">© 2025 CozyStay Homestay. Hak Cipta Terpelihara.</p>
+        </div>
+    </footer>
+
+    <script>
+        // JavaScript akan diletakkan di sini
+    </script>
+</body>
+</html>
+    <script  src="./script.js"></script>
+
+  </body>
+  
+</html>
